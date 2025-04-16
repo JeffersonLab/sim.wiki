@@ -3,5 +3,5 @@
 |--------|------------|
 | APP    | Code with an executable entry point.  An executable program |
 | LIB    | Code without an executable entry point.  Libs generally are intended to be shared/reused by other software.  Libs define an API. |
-| SCRIPT | A special type of app that is not compiled, but interpreted or otherwise a small, typically single file executable program |
+| SCRIPT | A special type of app that is generally a small, narrowly focused, single source file, power user targeted, and interpreted app. |
 | PLUGIN | A special type of library that can be added and removed from an APP at runtime instead of compile/build time |
